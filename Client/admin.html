@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initAdmin()">
+
+<h1 style="text-align:center;">Admin Dashboard</h1>
+
+<div class="admin-box">
+  <h2>Add Course</h2>
+
+<div>
+  <input type="text" id="courseName" placeholder="Course Name">
+  <input type="text" id="courseDesc" placeholder="Description">
+  <button onclick="addCourse()">Add Course</button>
+</div>
+
+<div id="adminCourses"></div>
+
+
+  <h3>Courses</h3>
+  <ul id="adminCourses"></ul>
+
+  <button onclick="logout()">Logout</button>
+</div>
+
+<h2 style="margin-left:120px;">Registered Students</h2>
+
+<table border="1" style="margin-left:120px; width:80%;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Roll No</th>
+      <th>Email</th>
+      <th>Registered At</th>
+    </tr>
+  </thead>
+  <tbody id="studentTable"></tbody>
+</table>
+
+<script src="app.js"></script>
+<script>
+  function initAdmin() {
+    loadAdminCourses();     
+    loadStudentsFromDB();
+  }
+</script>
+
+</body>
+</html>

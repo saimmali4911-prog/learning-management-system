@@ -1,0 +1,297 @@
+body {
+  background-color: #f4f7f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+
+  display: flex;
+  justify-content: flex-start;  
+  align-items: center;          
+  flex-direction: column;       
+
+  min-height: 100vh;
+  padding-top: 30px;
+}
+
+
+.auth-box {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 380px;
+    text-align: center;
+}
+
+/* Titles */
+.auth-box h2 {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+}
+input[type="text"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #003366;
+}
+.signup-container { 
+    background: white; 
+    padding: 2.5rem; 
+    border-radius: 12px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1); 
+    width: 500px; 
+    max-width: 90%;
+}
+.form-group { 
+    text-align: left; 
+    margin-bottom: 1rem; 
+
+}
+.form-group input { 
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 5px; 
+    box-sizing: border-box; 
+}
+
+.form-row { 
+    display: flex; 
+    gap: 15px; 
+    margin-bottom: 5px; 
+}
+
+.form-row .form-group { flex: 1; }
+label { 
+    font-size: 0.9rem; 
+    font-weight: 600; 
+    color:  #003366;; 
+}
+textarea { 
+    width: 100%; 
+    padding: 8px; 
+    margin-top: 5px; 
+    border: 1px solid #ccc; 
+    border-radius: 4px; 
+    resize: vertical; 
+}
+
+.dashboard {
+    width: 100%;
+     max-width: 750px; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.dashboard h1 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 25px;
+}
+.certificate-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.certificate-box {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.certificate-box h1 {
+  color: #2c3e50;
+}
+
+.certificate-box h2 {
+  color: #27ae60;
+  margin: 10px 0;
+}
+
+.certificate-box button {
+  margin-top: 20px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.course {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+    text-align: left; 
+}
+
+.course h3 {
+    margin: 0 0 10px 0;
+    color: #000;
+    font-size: 20px;
+}
+
+.course p {
+    margin: 0 0 15px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.dashboard > button {
+    margin-top: 10px;
+    background-color: #003366; 
+    width: 100px;
+}
+button {
+    width: 100%;
+    background-color: #003366; 
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #002244;
+}
+
+.auth-footer p {
+    margin-top: 20px;
+    margin-bottom: 5px;
+    color: #666;
+}
+.error {
+  color: red;
+  display: block;
+  margin-top: -15px;
+  margin-bottom: 10px;
+  text-align: left;
+  font-size: 15px;
+}
+
+h1 {
+  text-align: center;
+  margin: 30px 0 20px;
+  font-size: 32px;
+  color: #1f3a5f;
+}
+
+.admin-box {
+  width: 420px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+.admin-box input {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+
+.error {
+  display: block;
+  margin: 6px 0 10px;
+  font-size: 13px;
+  color: red;
+}
+
+
+.admin-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.admin-box button:hover {
+  background-color:  #002244;
+}
+
+
+#adminCourses li {
+  background: #f2f5f7;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 14px;
+}
+
+
+#adminCourses li button {
+  width: auto;
+  padding: 5px 12px;
+  font-size: 13px;
+  margin: 0;
+  background-color: #cf1e1e;
+  border-radius: 5px;
+}
+
+#adminCourses li button:hover {
+  background-color:  #002244;
+}
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 24px;
+  color: #1f3a5f;
+}
+
+#studentList {
+  width: 420px;
+  margin: 10px 0 50px 40px; 
+  list-style: none;
+  padding: 0;
+}
+
+#studentList li {
+  background: #eaf4ff;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: left;
+}
+

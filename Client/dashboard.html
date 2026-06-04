@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+    <h1 style="text-align: center;">My Courses</h1>
+    <div id="courses"></div>
+
+
+
+
+<button onclick="logout()">Logout</button>
+</div>
+<script src="app.js"></script>
+<script>
+  loadCourses();
+</script>
+
+<div id="certificateModal" class="certificate-modal">
+  <div class="certificate-box">
+    <h1>Certificate of Completion</h1>
+    <p>This certifies that</p>
+    <h2 id="certStudentName"></h2>
+    <p>has successfully completed the course</p>
+    <h3 id="certCourseName"></h3>
+
+    <button onclick="closeCertificate()">Close</button>
+  </div>
+</div>
+
+</body>
+</html>
